@@ -1,3 +1,5 @@
+DROP DATABASE IF EXISTS hotel_reservation_db;
+
 CREATE DATABASE IF NOT EXISTS hotel_reservation_db;
 USE hotel_reservation_db;
 
